@@ -11,8 +11,9 @@
 ---
 
 ## About
+AI engineer with nearly 3 years of production experience building AI products and automation for an Answer Engine Optimization (AEO / GEO / AI visibility) team. Kept 10+ production n8n workflows at zero unplanned downtime for 12 months and cut production incidents by 60% through standardized error handling, validation, and monitoring.
 
-Automation engineer with 3 years building production n8n workflows, LLM classification pipelines, agent integrations on AWS, and custom MCP servers. 10+ workflows running for 12 months with zero unplanned downtime.
+Built MCP servers, a Slack-based AI agent, and the database and tooling layer behind the team's reporting. Experienced with OpenAI, Anthropic, and OpenRouter APIs, REST/OAuth 2.0 integrations, Python, JavaScript, and SQL. Available for remote roles.
 
 ---
 
